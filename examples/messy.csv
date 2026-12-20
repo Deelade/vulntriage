@@ -1,0 +1,14 @@
+host,ip,cve,cvss,severity,asset,exposure,exploit_known,criticality,title
+legacy-01,10.0.5.5,CVE-2024-3001,9.8,critical,legacy-app,internal,false,medium,Deserialization flaw in the job runner
+legacy-01,10.0.5.5,CVE-2024-3002,9.4,critical,legacy-app,internal,false,medium,Heap overflow in the report parser
+legacy-01,10.0.5.5,CVE-2024-3003,9.1,critical,legacy-app,internal,false,medium,Path traversal in the file import
+legacy-01,10.0.5.5,CVE-2024-3004,9.0,critical,legacy-app,internal,false,medium,Command injection in the backup helper
+legacy-01,10.0.5.5,CVE-2024-3005,9.2,critical,legacy-app,internal,false,medium,Use-after-free in the template engine
+legacy-01,10.0.5.5,CVE-2024-3006,8.8,high,legacy-app,internal,false,medium,Integer overflow in the image decoder
+legacy-01,10.0.5.5,CVE-2024-3001,9.8,critical,legacy-app,internal,false,medium,Deserialization flaw in the job runner
+,10.0.5.6,CVE-2024-3007,7.2,high,unknown-asset,unknown,false,,Missing host in the scanner export
+web-02,203.0.113.30,,5.0,medium,public-web,internet,false,medium,Advisory without a CVE identifier
+web-02,203.0.113.30,CVE-2024-3008,high,high,public-web,internet,false,medium,Bad CVSS value from the scanner
+db-02,10.0.6.9,CVE-2024-3009,,medium,orders-db,internal,false,low,Row without a CVSS score
+cache-01,10.0.7.3,CVE-2024-3010,5.3,critical,cache,internal,false,low,Severity stated higher than the CVSS band
+ops-01,10.0.7.4,CVE-2024-3011,4.3,medium,internal-tools,partner,false,low,Exposure value outside the allowed set

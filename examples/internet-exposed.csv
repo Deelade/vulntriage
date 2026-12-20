@@ -1,0 +1,6 @@
+host,ip,cve,cvss,severity,asset,exposure,exploit_known,criticality,title
+web-01,203.0.113.10,CVE-2025-2001,9.8,critical,public-web,internet,yes,high,Remote code execution in the request parser
+web-01,203.0.113.10,CVE-2025-2002,8.1,high,public-web,internet,false,high,Authentication bypass in the admin panel
+api-01,203.0.113.20,CVE-2025-2003,7.5,high,partner-api,internet,false,medium,Server-side request forgery in the webhook client
+vpn-01,198.51.100.5,CVE-2025-2004,9.1,critical,remote-access,internal,yes,high,Pre-authentication buffer overflow in the VPN gateway
+db-01,10.0.2.20,CVE-2025-2005,6.5,medium,orders-db,internal,false,high,SQL injection in the reporting module

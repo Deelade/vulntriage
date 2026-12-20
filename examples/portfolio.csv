@@ -1,0 +1,21 @@
+host,ip,cve,cvss,severity,asset,exposure,exploit_known,criticality,title
+web-01,203.0.113.10,CVE-2025-4101,9.8,critical,public-web,internet,yes,high,Remote code execution in the upload handler
+web-01,203.0.113.10,CVE-2025-4102,8.2,high,public-web,internet,false,high,Stored cross-site scripting in the profile page
+web-01,203.0.113.10,CVE-2025-4103,6.1,medium,public-web,internet,false,high,Open redirect in the login return path
+web-02,203.0.113.11,CVE-2025-4104,9.1,critical,public-web,internet,false,high,SQL injection in the order lookup
+web-02,203.0.113.11,CVE-2025-4105,7.5,high,public-web,internet,yes,high,Path traversal in the invoice download
+web-02,203.0.113.11,CVE-2025-4106,4.3,medium,public-web,internet,false,high,Missing rate limit on the password reset
+api-01,203.0.113.20,CVE-2025-4107,8.8,high,partner-api,internet,false,medium,Insecure deserialization in the webhook body
+api-01,203.0.113.20,CVE-2025-4108,5.3,medium,partner-api,internet,false,medium,Verbose error messages leak stack traces
+api-01,203.0.113.20,CVE-2025-4109,3.7,low,partner-api,internet,false,medium,Weak TLS cipher still enabled on the edge
+db-01,10.0.2.20,CVE-2025-4110,9.0,critical,orders-db,internal,yes,high,Privilege escalation in the database extension
+db-01,10.0.2.20,CVE-2025-4111,7.4,high,orders-db,internal,false,high,Unauthenticated read in the replication listener
+db-01,10.0.2.20,CVE-2025-4112,5.0,medium,orders-db,internal,false,high,Weak password policy on service accounts
+vpn-01,198.51.100.5,CVE-2025-4113,9.6,critical,remote-access,internet,yes,high,Buffer overflow in the VPN handshake
+vpn-01,198.51.100.5,CVE-2025-4114,6.8,medium,remote-access,internet,false,high,Session token not rotated on reconnect
+vpn-01,198.51.100.5,CVE-2025-4115,2.9,low,remote-access,internet,false,high,Version banner discloses firmware build
+app-01,10.0.1.10,CVE-2025-4116,7.8,high,billing-api,internal,false,medium,Memory corruption in the PDF renderer
+app-01,10.0.1.10,CVE-2025-4117,4.9,medium,billing-api,internal,false,medium,Improper access check on invoice notes
+app-01,10.0.1.10,CVE-2025-4118,3.1,low,billing-api,internal,false,medium,Autocomplete enabled on the payment form
+backup-01,10.0.3.5,CVE-2025-4119,8.5,high,backup,internal,false,high,Backup agent accepts unauthenticated commands
+backup-01,10.0.3.5,CVE-2025-4120,6.4,medium,backup,internal,false,high,Backups stored without client-side encryption

@@ -1,0 +1,4 @@
+host,ip,cve,cvss,severity,asset,exposure,exploit_known,criticality,title
+app-01,10.0.1.10,CVE-2025-1001,3.1,low,billing-api,internal,false,low,Reflected cross-site scripting in the search page
+app-02,10.0.1.11,CVE-2025-1002,5.3,medium,customer-portal,internal,false,low,Information disclosure in the status endpoint
+db-01,10.0.2.20,CVE-2025-1003,2.2,low,orders-db,internal,false,low,Minor denial of service in the query parser

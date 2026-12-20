@@ -1,0 +1,38 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.10", "3.11", "3.12"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: Run tests
+        run: python -m unittest discover -s tests -v
+      - name: Demo triage (internet-exposed, expected exit code 1)
+        run: |
+          set +e
+          python -m vulntriage triage examples/internet-exposed.csv --format text
+          code=$?
+          test "$code" -eq 1
+      - name: Demo triage (JSON report, expected exit code 1)
+        run: |
+          set +e
+          python -m vulntriage triage examples/messy.csv --format json -o "${RUNNER_TEMP}/vulntriage.json"
+          code=$?
+          test "$code" -eq 1
+          test -s "${RUNNER_TEMP}/vulntriage.json"
+          python -c "import json,sys; d=json.load(open(sys.argv[1])); assert d['tool']=='vulntriage'; assert d['summary']['total']>0" "${RUNNER_TEMP}/vulntriage.json"
+      - name: Demo triage (clean low-risk export passes)
+        run: python -m vulntriage triage examples/low-risk.csv --format text
+      - name: Demo rules listing
+        run: python -m vulntriage rules > /dev/null
